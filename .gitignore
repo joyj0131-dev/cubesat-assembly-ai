@@ -1,0 +1,38 @@
+# 로컬 진행 기록과 도구 설정
+/PROGRESS.md
+/.robium/
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Python
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+# ROS 2 및 MuJoCo 실행 결과
+/ros2_ws/build/
+/ros2_ws/install/
+/ros2_ws/log/
+MUJOCO_LOG.TXT
+
+# 생성 데이터와 학습 결과 (변환 코드와 결과 표는 추적)
+/data/raw/
+/data/processed/
+/datasets/
+/checkpoints/
+/outputs/
+/wandb/
+*.pt
+*.pth
+*.safetensors
+*.mp4
